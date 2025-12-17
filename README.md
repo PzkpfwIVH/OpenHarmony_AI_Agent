@@ -4,8 +4,11 @@
 
 ## 环境
 
+测试设备：Bianbu Cloud云计算设备
+
 |类型|名称|版本|
 |----|----|----|
-|操作系统SDK|OpenHarmony|12|
+|操作系统|OpenHarmony|4.x|
+|操作系统SDK|OpenHarmony SDK|12|
 |Permission|ohos.permission.INTERNET|无|
 |Permission|ohos.permission.GET_NETWORK_INFO|无|
